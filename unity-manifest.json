@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "game": "cell-machine",
+  "generatedAt": "2026-07-13T15:37:09.222Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/webv0_1_1.data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 10085999,
+      "sha256": "28397458247a6230cf090b6a6d4a708256a410b7c21a00f22ad3b2a56407920f",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-28397458247a6230/part-000.bin",
+          "size": 10085999,
+          "sha256": "28397458247a6230cf090b6a6d4a708256a410b7c21a00f22ad3b2a56407920f"
+        }
+      ]
+    },
+    "Build/webv0_1_1.wasm.code.unityweb": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 19864961,
+      "sha256": "458c8ce93aadedc85df04906a01935065973d1b65fba6c577069f62f16178234",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-458c8ce93aadedc8/part-000.bin",
+          "size": 19864961,
+          "sha256": "458c8ce93aadedc85df04906a01935065973d1b65fba6c577069f62f16178234"
+        }
+      ]
+    },
+    "Build/webv0_1_1.wasm.framework.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 491108,
+      "sha256": "cc48e160d5ebc408d38421b07a29b034b0ec2bfa55e28cee708aa55222b6596a",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-cc48e160d5ebc408/part-000.bin",
+          "size": 491108,
+          "sha256": "cc48e160d5ebc408d38421b07a29b034b0ec2bfa55e28cee708aa55222b6596a"
+        }
+      ]
+    }
+  }
+}
